@@ -1,0 +1,2764 @@
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[08:57:36] filterscripts = ""  (string)
+[08:57:36] 
+[08:57:36] Server Plugins
+[08:57:36] --------------
+[08:57:36]  Loading plugin: xStreamer
+[08:57:36] xStreamer plugin loaded
+[08:57:36]   Loaded.
+[08:57:36]  Loading plugin: mysql
+[08:57:36] 
+
+  > MySQL plugin R5 successfully loaded.
+
+[08:57:36]   Loaded.
+[08:57:36]  Loaded 2 plugins.
+
+[08:57:36] 
+[08:57:36] Ban list
+[08:57:36] --------
+[08:57:36]  Loaded: samp.ban
+[08:57:36] 
+[08:57:36] 
+[08:57:36] Filterscripts
+[08:57:36] ---------------
+[08:57:36]   Loaded 0 filterscripts.
+
+[08:57:36] MYSQL: Connecting...
+[08:57:36] MYSQL: Connection successful.
+[08:57:36]  
+[08:57:36] ===============================================
+[08:57:36]      Loading Gamemode... ( GTA FANTASYZING )   
+[08:57:36] ===============================================
+[08:57:36]  
+[08:57:36] Number of vehicle models: 0
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[08:58:05] filterscripts = ""  (string)
+[08:58:05] 
+[08:58:05] Server Plugins
+[08:58:05] --------------
+[08:58:05]  Loading plugin: xStreamer
+[08:58:05] xStreamer plugin loaded
+[08:58:05]   Loaded.
+[08:58:05]  Loading plugin: mysql
+[08:58:05] 
+
+  > MySQL plugin R5 successfully loaded.
+
+[08:58:05]   Loaded.
+[08:58:05]  Loaded 2 plugins.
+
+[08:58:05] 
+[08:58:05] Ban list
+[08:58:05] --------
+[08:58:05]  Loaded: samp.ban
+[08:58:05] 
+[08:58:05] 
+[08:58:05] Filterscripts
+[08:58:05] ---------------
+[08:58:05]   Loaded 0 filterscripts.
+
+[08:58:05] MYSQL: Connecting...
+[08:58:05] MYSQL: Connection successful.
+[08:58:05]  
+[08:58:05] ===============================================
+[08:58:05]      Loading Gamemode... ( GTA FANTASYZING )   
+[08:58:05] ===============================================
+[08:58:05]  
+[08:58:05] Number of vehicle models: 0
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[08:58:19] filterscripts = ""  (string)
+[08:58:19] 
+[08:58:19] Server Plugins
+[08:58:19] --------------
+[08:58:19]  Loading plugin: xStreamer
+[08:58:19] xStreamer plugin loaded
+[08:58:19]   Loaded.
+[08:58:19]  Loading plugin: mysql
+[08:58:19] 
+
+  > MySQL plugin R5 successfully loaded.
+
+[08:58:19]   Loaded.
+[08:58:19]  Loaded 2 plugins.
+
+[08:58:19] 
+[08:58:19] Ban list
+[08:58:19] --------
+[08:58:19]  Loaded: samp.ban
+[08:58:19] 
+[08:58:19] 
+[08:58:19] Filterscripts
+[08:58:19] ---------------
+[08:58:19]   Loaded 0 filterscripts.
+
+[08:58:19] MYSQL: Connecting...
+[08:58:19] MYSQL: Connection successful.
+[08:58:19]  
+[08:58:19] ===============================================
+[08:58:19]     Loading Gamemode... ( GTA FANTASYZING )   
+[08:58:19] ===============================================
+[08:58:19]  
+[08:58:19] Number of vehicle models: 0
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[08:59:00] filterscripts = ""  (string)
+[08:59:00] 
+[08:59:00] Server Plugins
+[08:59:00] --------------
+[08:59:00]  Loading plugin: xStreamer
+[08:59:00] xStreamer plugin loaded
+[08:59:00]   Loaded.
+[08:59:00]  Loading plugin: mysql
+[08:59:00] 
+
+  > MySQL plugin R5 successfully loaded.
+
+[08:59:00]   Loaded.
+[08:59:00]  Loaded 2 plugins.
+
+[08:59:00] 
+[08:59:00] Ban list
+[08:59:00] --------
+[08:59:00]  Loaded: samp.ban
+[08:59:00] 
+[08:59:00] 
+[08:59:00] Filterscripts
+[08:59:00] ---------------
+[08:59:00]   Loaded 0 filterscripts.
+
+[08:59:00] MYSQL: Connecting...
+[08:59:00] MYSQL: Connection successful.
+[08:59:00]  
+[08:59:00] ===============================================
+[08:59:00]     Loading Gamemode... ( GTA FANTASYZING )   
+[08:59:00] ===============================================
+[08:59:00]  
+[08:59:00] Number of vehicle models: 0
+[08:59:20] [connection] 127.0.0.1:51165 requests connection cookie.
+[08:59:21] [connection] incoming connection: 127.0.0.1:51165 id: 0
+[08:59:22] [join] ADMIN has joined the server (0:127.0.0.1)
+[08:59:31] Player 0 signed up and their ID value is 0.
+[08:59:45] ADMIN has logged in.
+[08:59:45] ADMIN has logged in.
+[09:01:01] [chat] [ADMIN]: hyh
+[09:01:08] [chat] [ADMIN]: .
+[09:01:08] [chat] [ADMIN]: .
+[09:01:09] [chat] [ADMIN]: .
+[09:01:10] [chat] [ADMIN]: .
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[09:03:10] filterscripts = ""  (string)
+[09:03:10] 
+[09:03:10] Server Plugins
+[09:03:10] --------------
+[09:03:10]  Loading plugin: xStreamer
+[09:03:10] xStreamer plugin loaded
+[09:03:10]   Loaded.
+[09:03:10]  Loading plugin: mysql
+[09:03:10] 
+
+  > MySQL plugin R5 successfully loaded.
+
+[09:03:10]   Loaded.
+[09:03:10]  Loaded 2 plugins.
+
+[09:03:10] 
+[09:03:10] Ban list
+[09:03:10] --------
+[09:03:10]  Loaded: samp.ban
+[09:03:10] 
+[09:03:10] 
+[09:03:10] Filterscripts
+[09:03:10] ---------------
+[09:03:10]   Loaded 0 filterscripts.
+
+[09:03:10] MYSQL: Connecting...
+[09:03:10] MYSQL: Connection successful.
+[09:03:10]  
+[09:03:10] ===============================================
+[09:03:10]     Loading Gamemode... ( GTA FANTASYZING )   
+[09:03:10] ===============================================
+[09:03:10]  
+[09:03:10] Number of vehicle models: 0
+[09:03:25] [connection] 127.0.0.1:54584 requests connection cookie.
+[09:03:26] [connection] incoming connection: 127.0.0.1:54584 id: 0
+[09:03:26] [join] ADMIN has joined the server (0:127.0.0.1)
+[09:03:26] MySQL:Players ADMIN have SQLID = 0
+[09:03:44] ADMIN has logged in.
+[09:03:44] ADMIN has logged in.
+[09:03:46] [chat] [ADMIN]: .
+[09:04:29] ADMIN has left the Server [Quit]
+[09:04:29] [part] ADMIN has left the server (0:1)
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[09:19:20] filterscripts = ""  (string)
+[09:19:20] 
+[09:19:20] Server Plugins
+[09:19:20] --------------
+[09:19:20]  Loading plugin: xStreamer
+[09:19:20] xStreamer plugin loaded
+[09:19:20]   Loaded.
+[09:19:20]  Loading plugin: mysql
+[09:19:20] 
+
+  > MySQL plugin R5 successfully loaded.
+
+[09:19:20]   Loaded.
+[09:19:20]  Loaded 2 plugins.
+
+[09:19:20] 
+[09:19:20] Ban list
+[09:19:20] --------
+[09:19:20]  Loaded: samp.ban
+[09:19:20] 
+[09:19:20] 
+[09:19:20] Filterscripts
+[09:19:20] ---------------
+[09:19:20]   Loaded 0 filterscripts.
+
+[09:19:20] MYSQL: Connecting...
+[09:19:20] MYSQL: Connection successful.
+[09:19:20]  
+[09:19:20] ===============================================
+[09:19:20]     Loading Gamemode... ( GTA FANTASYZING )   
+[09:19:20] ===============================================
+[09:19:20]  
+[09:19:20] Number of vehicle models: 0
+[09:19:38] [connection] 127.0.0.1:63167 requests connection cookie.
+[09:19:39] [connection] incoming connection: 127.0.0.1:63167 id: 0
+[09:19:39] [join] ADMIN has joined the server (0:127.0.0.1)
+[09:19:39] MySQL:Players ADMIN have SQLID = 0
+[09:19:44] ADMIN has logged in.
+[09:19:44] ADMIN has logged in.
+[09:20:17] ADMIN has left the Server [Quit]
+[09:20:17] [part] ADMIN has left the server (0:1)
+[09:20:48] [connection] 127.0.0.1:57096 requests connection cookie.
+[09:20:49] [connection] incoming connection: 127.0.0.1:57096 id: 0
+[09:20:50] [join] ADMIN has joined the server (0:127.0.0.1)
+[09:20:50] MySQL:Players ADMIN have SQLID = 0
+[09:20:54] ADMIN has logged in.
+[09:20:54] ADMIN has logged in.
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[09:24:40] filterscripts = ""  (string)
+[09:24:40] 
+[09:24:40] Server Plugins
+[09:24:40] --------------
+[09:24:40]  Loading plugin: xStreamer
+[09:24:40] xStreamer plugin loaded
+[09:24:40]   Loaded.
+[09:24:40]  Loading plugin: mysql
+[09:24:40] 
+
+  > MySQL plugin R5 successfully loaded.
+
+[09:24:40]   Loaded.
+[09:24:40]  Loaded 2 plugins.
+
+[09:24:40] 
+[09:24:40] Ban list
+[09:24:40] --------
+[09:24:40]  Loaded: samp.ban
+[09:24:40] 
+[09:24:40] 
+[09:24:40] Filterscripts
+[09:24:40] ---------------
+[09:24:40]   Loaded 0 filterscripts.
+
+[09:24:40] MYSQL: Connecting...
+[09:24:40] MYSQL: Connection successful.
+[09:24:40]  
+[09:24:40] ===============================================
+[09:24:40]     Loading Gamemode... ( GTA FANTASYZING )   
+[09:24:40] ===============================================
+[09:24:40]  
+[09:24:40] Number of vehicle models: 0
+[09:24:56] [connection] 127.0.0.1:52984 requests connection cookie.
+[09:24:57] [connection] incoming connection: 127.0.0.1:52984 id: 0
+[09:24:57] [join] ADMIN has joined the server (0:127.0.0.1)
+[09:24:57] MySQL:Players ADMIN have SQLID = 0
+[09:25:02] ADMIN has logged in.
+[09:25:02] ADMIN has logged in.
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[09:28:13] filterscripts = ""  (string)
+[09:28:13] 
+[09:28:13] Server Plugins
+[09:28:13] --------------
+[09:28:13]  Loading plugin: xStreamer
+[09:28:13] xStreamer plugin loaded
+[09:28:13]   Loaded.
+[09:28:13]  Loading plugin: mysql
+[09:28:13] 
+
+  > MySQL plugin R5 successfully loaded.
+
+[09:28:13]   Loaded.
+[09:28:13]  Loaded 2 plugins.
+
+[09:28:13] 
+[09:28:13] Ban list
+[09:28:13] --------
+[09:28:13]  Loaded: samp.ban
+[09:28:13] 
+[09:28:13] 
+[09:28:13] Filterscripts
+[09:28:13] ---------------
+[09:28:13]   Loaded 0 filterscripts.
+
+[09:28:13] MYSQL: Connecting...
+[09:28:13] MYSQL: Connection successful.
+[09:28:13]  
+[09:28:13] ===============================================
+[09:28:13]     Loading Gamemode... ( GTA FANTASYZING )   
+[09:28:13] ===============================================
+[09:28:13]  
+[09:28:13] Number of vehicle models: 0
+[09:28:33] [connection] 127.0.0.1:62220 requests connection cookie.
+[09:28:34] [connection] incoming connection: 127.0.0.1:62220 id: 0
+[09:28:35] [join] ADMIN has joined the server (0:127.0.0.1)
+[09:28:35] MySQL:Players ADMIN have SQLID = 0
+[09:28:39] ADMIN has logged in.
+[09:28:39] ADMIN has logged in.
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[09:48:00] filterscripts = ""  (string)
+[09:48:00] 
+[09:48:00] Server Plugins
+[09:48:00] --------------
+[09:48:00]  Loading plugin: xStreamer
+[09:48:00] xStreamer plugin loaded
+[09:48:00]   Loaded.
+[09:48:00]  Loading plugin: mysql
+[09:48:00] 
+
+  > MySQL plugin R5 successfully loaded.
+
+[09:48:00]   Loaded.
+[09:48:00]  Loaded 2 plugins.
+
+[09:48:00] 
+[09:48:00] Ban list
+[09:48:00] --------
+[09:48:00]  Loaded: samp.ban
+[09:48:00] 
+[09:48:00] 
+[09:48:00] Filterscripts
+[09:48:00] ---------------
+[09:48:00]   Loaded 0 filterscripts.
+
+[09:48:00] MYSQL: Connecting...
+[09:48:00] MYSQL: Connection successful.
+[09:48:00]  
+[09:48:00] ===============================================
+[09:48:00]     Loading Gamemode... ( GTA FANTASYZING )   
+[09:48:00] ===============================================
+[09:48:00]  
+[09:48:00] Number of vehicle models: 0
+[09:48:19] [connection] 127.0.0.1:61616 requests connection cookie.
+[09:48:20] [connection] incoming connection: 127.0.0.1:61616 id: 0
+[09:48:20] [join] ADMIN has joined the server (0:127.0.0.1)
+[09:48:20] MySQL:Players ADMIN have SQLID = 0
+[09:48:24] ADMIN has logged in.
+[09:48:24] ADMIN has logged in.
+[09:48:45] ADMIN has left the Server [Quit]
+[09:48:45] [part] ADMIN has left the server (0:1)
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[09:02:15] filterscripts = ""  (string)
+[09:02:15] 
+[09:02:15] Server Plugins
+[09:02:15] --------------
+[09:02:15]  Loading plugin: xStreamer
+[09:02:15] xStreamer plugin loaded
+[09:02:15]   Loaded.
+[09:02:15]  Loading plugin: mysql
+[09:02:15] 
+
+  > MySQL plugin R5 successfully loaded.
+
+[09:02:15]   Loaded.
+[09:02:15]  Loaded 2 plugins.
+
+[09:02:15] 
+[09:02:15] Ban list
+[09:02:15] --------
+[09:02:15]  Loaded: samp.ban
+[09:02:15] 
+[09:02:15] 
+[09:02:15] Filterscripts
+[09:02:15] ---------------
+[09:02:15]   Loaded 0 filterscripts.
+
+[09:02:15] MYSQL: Connecting...
+[09:02:15] MYSQL: Connection successful.
+[09:02:15]  
+[09:02:15] ===============================================
+[09:02:15]     Loading Gamemode... ( GTA FANTASYZING )   
+[09:02:15] ===============================================
+[09:02:15]  
+[09:02:15] Number of vehicle models: 0
+[09:02:44] [connection] 127.0.0.1:54504 requests connection cookie.
+[09:02:45] [connection] incoming connection: 127.0.0.1:54504 id: 0
+[09:02:45] [join] ADMIN has joined the server (0:127.0.0.1)
+[09:02:45] MySQL:Players ADMIN have SQLID = 0
+[09:02:50] ADMIN has logged in.
+[09:02:50] ADMIN has logged in.
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[09:14:32] filterscripts = ""  (string)
+[09:14:32] 
+[09:14:32] Server Plugins
+[09:14:32] --------------
+[09:14:32]  Loading plugin: xStreamer
+[09:14:32] xStreamer plugin loaded
+[09:14:32]   Loaded.
+[09:14:32]  Loading plugin: mysql
+[09:14:32] 
+
+  > MySQL plugin R5 successfully loaded.
+
+[09:14:32]   Loaded.
+[09:14:32]  Loaded 2 plugins.
+
+[09:14:32] 
+[09:14:32] Ban list
+[09:14:32] --------
+[09:14:32]  Loaded: samp.ban
+[09:14:32] 
+[09:14:32] 
+[09:14:32] Filterscripts
+[09:14:32] ---------------
+[09:14:32]   Loaded 0 filterscripts.
+
+[09:14:32] MYSQL: Connecting...
+[09:14:32] MYSQL: Connection successful.
+[09:14:32]  
+[09:14:32] ===============================================
+[09:14:32]     Loading Gamemode... ( GTA FANTASYZING )   
+[09:14:32] ===============================================
+[09:14:32]  
+[09:14:32] Number of vehicle models: 0
+[09:14:43] [connection] 127.0.0.1:49174 requests connection cookie.
+[09:14:44] [connection] incoming connection: 127.0.0.1:49174 id: 0
+[09:14:45] [join] ADMIN has joined the server (0:127.0.0.1)
+[09:14:45] MySQL:Players ADMIN have SQLID = 0
+[09:14:49] ADMIN has logged in.
+[09:14:49] ADMIN has logged in.
+[09:15:12] [chat] [ADMIN]: y
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[09:19:05] filterscripts = ""  (string)
+[09:19:05] 
+[09:19:05] Server Plugins
+[09:19:05] --------------
+[09:19:05]  Loading plugin: xStreamer
+[09:19:05] xStreamer plugin loaded
+[09:19:05]   Loaded.
+[09:19:05]  Loading plugin: mysql
+[09:19:05] 
+
+  > MySQL plugin R5 successfully loaded.
+
+[09:19:05]   Loaded.
+[09:19:05]  Loaded 2 plugins.
+
+[09:19:05] 
+[09:19:05] Ban list
+[09:19:05] --------
+[09:19:05]  Loaded: samp.ban
+[09:19:05] 
+[09:19:05] 
+[09:19:05] Filterscripts
+[09:19:05] ---------------
+[09:19:05]   Loaded 0 filterscripts.
+
+[09:19:05] MYSQL: Connecting...
+[09:19:05] MYSQL: Connection successful.
+[09:19:05]  
+[09:19:05] ===============================================
+[09:19:05]     Loading Gamemode... ( GTA FANTASYZING )   
+[09:19:05] ===============================================
+[09:19:05]  
+[09:19:05] Number of vehicle models: 0
+[09:19:23] [connection] 127.0.0.1:52837 requests connection cookie.
+[09:19:24] [connection] incoming connection: 127.0.0.1:52837 id: 0
+[09:19:24] [join] ADMIN has joined the server (0:127.0.0.1)
+[09:19:24] MySQL:Players ADMIN have SQLID = 0
+[09:19:29] ADMIN has logged in.
+[09:19:29] ADMIN has logged in.
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[09:27:41] filterscripts = ""  (string)
+[09:27:41] 
+[09:27:41] Server Plugins
+[09:27:41] --------------
+[09:27:41]  Loading plugin: xStreamer
+[09:27:41] xStreamer plugin loaded
+[09:27:41]   Loaded.
+[09:27:41]  Loading plugin: mysql
+[09:27:41] 
+
+  > MySQL plugin R5 successfully loaded.
+
+[09:27:41]   Loaded.
+[09:27:41]  Loaded 2 plugins.
+
+[09:27:41] 
+[09:27:41] Ban list
+[09:27:41] --------
+[09:27:41]  Loaded: samp.ban
+[09:27:41] 
+[09:27:41] 
+[09:27:41] Filterscripts
+[09:27:41] ---------------
+[09:27:41]   Loaded 0 filterscripts.
+
+[09:27:41] MYSQL: Connecting...
+[09:27:41] MYSQL: Connection successful.
+[09:27:41]  
+[09:27:41] ===============================================
+[09:27:41]     Loading Gamemode... ( GTA FANTASYZING )   
+[09:27:41] ===============================================
+[09:27:41]  
+[09:27:41] Number of vehicle models: 0
+[09:27:59] [connection] 127.0.0.1:51092 requests connection cookie.
+[09:28:00] [connection] incoming connection: 127.0.0.1:51092 id: 0
+[09:28:00] [join] ADMIN has joined the server (0:127.0.0.1)
+[09:28:00] MySQL:Players ADMIN have SQLID = 0
+[09:28:04] ADMIN has logged in.
+[09:28:04] ADMIN has logged in.
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[09:30:19] filterscripts = ""  (string)
+[09:30:19] 
+[09:30:19] Server Plugins
+[09:30:19] --------------
+[09:30:19]  Loading plugin: xStreamer
+[09:30:19] xStreamer plugin loaded
+[09:30:19]   Loaded.
+[09:30:19]  Loading plugin: mysql
+[09:30:19] 
+
+  > MySQL plugin R5 successfully loaded.
+
+[09:30:19]   Loaded.
+[09:30:19]  Loaded 2 plugins.
+
+[09:30:19] 
+[09:30:19] Ban list
+[09:30:19] --------
+[09:30:19]  Loaded: samp.ban
+[09:30:19] 
+[09:30:19] 
+[09:30:19] Filterscripts
+[09:30:19] ---------------
+[09:30:19]   Loaded 0 filterscripts.
+
+[09:30:19] MYSQL: Connecting...
+[09:30:19] MYSQL: Connection successful.
+[09:30:19]  
+[09:30:19] ===============================================
+[09:30:19]     Loading Gamemode... ( GTA FANTASYZING )   
+[09:30:19] ===============================================
+[09:30:19]  
+[09:30:19] Number of vehicle models: 0
+[09:30:40] [connection] 127.0.0.1:57671 requests connection cookie.
+[09:30:41] [connection] incoming connection: 127.0.0.1:57671 id: 0
+[09:30:41] [join] ADMIN has joined the server (0:127.0.0.1)
+[09:30:41] MySQL:Players ADMIN have SQLID = 0
+[09:30:48] ADMIN has logged in.
+[09:30:48] ADMIN has logged in.
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[09:50:20] filterscripts = ""  (string)
+[09:50:20] 
+[09:50:20] Server Plugins
+[09:50:20] --------------
+[09:50:20]  Loading plugin: xStreamer
+[09:50:20] xStreamer plugin loaded
+[09:50:20]   Loaded.
+[09:50:20]  Loading plugin: mysql
+[09:50:20] 
+
+  > MySQL plugin R5 successfully loaded.
+
+[09:50:20]   Loaded.
+[09:50:20]  Loaded 2 plugins.
+
+[09:50:20] 
+[09:50:20] Ban list
+[09:50:20] --------
+[09:50:20]  Loaded: samp.ban
+[09:50:20] 
+[09:50:20] 
+[09:50:20] Filterscripts
+[09:50:20] ---------------
+[09:50:20]   Loaded 0 filterscripts.
+
+[09:50:20] MYSQL: Connecting...
+[09:50:20] MYSQL: Connection successful.
+[09:50:20]  
+[09:50:20] ===============================================
+[09:50:20]     Loading Gamemode... ( GTA FANTASYZING )   
+[09:50:20] ===============================================
+[09:50:20]  
+[09:50:20] Number of vehicle models: 0
+[09:50:30] [connection] 127.0.0.1:65310 requests connection cookie.
+[09:50:31] [connection] incoming connection: 127.0.0.1:65310 id: 0
+[09:50:31] [join] ADMIN has joined the server (0:127.0.0.1)
+[09:50:31] MySQL:Players ADMIN have SQLID = 0
+[09:50:35] ADMIN has logged in.
+[09:50:35] ADMIN has logged in.
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[09:53:29] filterscripts = ""  (string)
+[09:53:29] 
+[09:53:29] Server Plugins
+[09:53:29] --------------
+[09:53:29]  Loading plugin: xStreamer
+[09:53:29] xStreamer plugin loaded
+[09:53:29]   Loaded.
+[09:53:29]  Loading plugin: mysql
+[09:53:29] 
+
+  > MySQL plugin R5 successfully loaded.
+
+[09:53:29]   Loaded.
+[09:53:29]  Loaded 2 plugins.
+
+[09:53:29] 
+[09:53:29] Ban list
+[09:53:29] --------
+[09:53:29]  Loaded: samp.ban
+[09:53:29] 
+[09:53:29] 
+[09:53:29] Filterscripts
+[09:53:29] ---------------
+[09:53:29]   Loaded 0 filterscripts.
+
+[09:53:29] MYSQL: Connecting...
+[09:53:29] MYSQL: Connection successful.
+[09:53:29]  
+[09:53:29] ===============================================
+[09:53:29]     Loading Gamemode... ( GTA FANTASYZING )   
+[09:53:29] ===============================================
+[09:53:29]  
+[09:53:29] Number of vehicle models: 0
+[09:53:51] [connection] 127.0.0.1:51673 requests connection cookie.
+[09:53:52] [connection] incoming connection: 127.0.0.1:51673 id: 0
+[09:53:52] [join] ADMIN has joined the server (0:127.0.0.1)
+[09:53:52] MySQL:Players ADMIN have SQLID = 0
+[09:53:56] ADMIN has logged in.
+[09:53:56] ADMIN has logged in.
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[09:57:32] filterscripts = ""  (string)
+[09:57:32] 
+[09:57:32] Server Plugins
+[09:57:32] --------------
+[09:57:32]  Loading plugin: xStreamer
+[09:57:32] xStreamer plugin loaded
+[09:57:32]   Loaded.
+[09:57:32]  Loading plugin: mysql
+[09:57:32] 
+
+  > MySQL plugin R5 successfully loaded.
+
+[09:57:32]   Loaded.
+[09:57:32]  Loaded 2 plugins.
+
+[09:57:32] 
+[09:57:32] Ban list
+[09:57:32] --------
+[09:57:32]  Loaded: samp.ban
+[09:57:32] 
+[09:57:32] 
+[09:57:32] Filterscripts
+[09:57:32] ---------------
+[09:57:32]   Loaded 0 filterscripts.
+
+[09:57:32] MYSQL: Connecting...
+[09:57:32] MYSQL: Connection successful.
+[09:57:32]  
+[09:57:32] ===============================================
+[09:57:32]     Loading Gamemode... ( GTA FANTASYZING )   
+[09:57:32] ===============================================
+[09:57:32]  
+[09:57:32] Number of vehicle models: 0
+[09:57:47] [connection] 127.0.0.1:60834 requests connection cookie.
+[09:57:48] [connection] incoming connection: 127.0.0.1:60834 id: 0
+[09:57:49] [join] ADMIN has joined the server (0:127.0.0.1)
+[09:57:49] MySQL:Players ADMIN have SQLID = 0
+[09:57:53] ADMIN has logged in.
+[09:57:53] ADMIN has logged in.
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[09:58:45] filterscripts = ""  (string)
+[09:58:45] 
+[09:58:45] Server Plugins
+[09:58:45] --------------
+[09:58:45]  Loading plugin: xStreamer
+[09:58:45] xStreamer plugin loaded
+[09:58:45]   Loaded.
+[09:58:45]  Loading plugin: mysql
+[09:58:45] 
+
+  > MySQL plugin R5 successfully loaded.
+
+[09:58:45]   Loaded.
+[09:58:45]  Loaded 2 plugins.
+
+[09:58:45] 
+[09:58:45] Ban list
+[09:58:45] --------
+[09:58:45]  Loaded: samp.ban
+[09:58:45] 
+[09:58:45] 
+[09:58:45] Filterscripts
+[09:58:45] ---------------
+[09:58:45]   Loaded 0 filterscripts.
+
+[09:58:45] MYSQL: Connecting...
+[09:58:45] MYSQL: Connection successful.
+[09:58:45]  
+[09:58:45] ===============================================
+[09:58:45]     Loading Gamemode... ( GTA FANTASYZING )   
+[09:58:45] ===============================================
+[09:58:45]  
+[09:58:45] Number of vehicle models: 0
+[09:58:58] [connection] 127.0.0.1:51785 requests connection cookie.
+[09:58:59] [connection] incoming connection: 127.0.0.1:51785 id: 0
+[09:58:59] [join] ADMIN has joined the server (0:127.0.0.1)
+[09:58:59] MySQL:Players ADMIN have SQLID = 0
+[09:59:03] ADMIN has logged in.
+[09:59:03] ADMIN has logged in.
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[09:59:31] filterscripts = ""  (string)
+[09:59:31] 
+[09:59:31] Server Plugins
+[09:59:31] --------------
+[09:59:31]  Loading plugin: xStreamer
+[09:59:31] xStreamer plugin loaded
+[09:59:31]   Loaded.
+[09:59:31]  Loading plugin: mysql
+[09:59:31] 
+
+  > MySQL plugin R5 successfully loaded.
+
+[09:59:31]   Loaded.
+[09:59:31]  Loaded 2 plugins.
+
+[09:59:31] 
+[09:59:31] Ban list
+[09:59:31] --------
+[09:59:31]  Loaded: samp.ban
+[09:59:31] 
+[09:59:31] 
+[09:59:31] Filterscripts
+[09:59:31] ---------------
+[09:59:31]   Loaded 0 filterscripts.
+
+[09:59:31] MYSQL: Connecting...
+[09:59:31] MYSQL: Connection successful.
+[09:59:31]  
+[09:59:31] ===============================================
+[09:59:31]     Loading Gamemode... ( GTA FANTASYZING )   
+[09:59:31] ===============================================
+[09:59:31]  
+[09:59:31] Number of vehicle models: 0
+[09:59:52] [connection] 127.0.0.1:61605 requests connection cookie.
+[09:59:53] [connection] incoming connection: 127.0.0.1:61605 id: 0
+[09:59:54] [join] ADMIN has joined the server (0:127.0.0.1)
+[09:59:54] MySQL:Players ADMIN have SQLID = 0
+[09:59:58] ADMIN has logged in.
+[09:59:58] ADMIN has logged in.
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[10:03:52] filterscripts = ""  (string)
+[10:03:52] 
+[10:03:52] Server Plugins
+[10:03:52] --------------
+[10:03:52]  Loading plugin: xStreamer
+[10:03:52] xStreamer plugin loaded
+[10:03:52]   Loaded.
+[10:03:52]  Loading plugin: mysql
+[10:03:52] 
+
+  > MySQL plugin R5 successfully loaded.
+
+[10:03:52]   Loaded.
+[10:03:52]  Loaded 2 plugins.
+
+[10:03:52] 
+[10:03:52] Ban list
+[10:03:52] --------
+[10:03:52]  Loaded: samp.ban
+[10:03:52] 
+[10:03:52] 
+[10:03:52] Filterscripts
+[10:03:52] ---------------
+[10:03:52]   Loaded 0 filterscripts.
+
+[10:03:52] MYSQL: Connecting...
+[10:03:52] MYSQL: Connection successful.
+[10:03:52]  
+[10:03:52] ===============================================
+[10:03:52]     Loading Gamemode... ( GTA FANTASYZING )   
+[10:03:52] ===============================================
+[10:03:52]  
+[10:03:52] Number of vehicle models: 0
+[10:04:08] [connection] 127.0.0.1:65197 requests connection cookie.
+[10:04:09] [connection] incoming connection: 127.0.0.1:65197 id: 0
+[10:04:09] [join] ADMIN has joined the server (0:127.0.0.1)
+[10:04:09] MySQL:Players ADMIN have SQLID = 0
+[10:04:13] ADMIN has logged in.
+[10:04:13] ADMIN has logged in.
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[10:06:24] filterscripts = ""  (string)
+[10:06:24] 
+[10:06:24] Server Plugins
+[10:06:24] --------------
+[10:06:24]  Loading plugin: xStreamer
+[10:06:24] xStreamer plugin loaded
+[10:06:24]   Loaded.
+[10:06:24]  Loading plugin: mysql
+[10:06:24] 
+
+  > MySQL plugin R5 successfully loaded.
+
+[10:06:24]   Loaded.
+[10:06:24]  Loaded 2 plugins.
+
+[10:06:24] 
+[10:06:24] Ban list
+[10:06:24] --------
+[10:06:24]  Loaded: samp.ban
+[10:06:24] 
+[10:06:24] 
+[10:06:24] Filterscripts
+[10:06:24] ---------------
+[10:06:24]   Loaded 0 filterscripts.
+
+[10:06:24] MYSQL: Connecting...
+[10:06:24] MYSQL: Connection successful.
+[10:06:24]  
+[10:06:24] ===============================================
+[10:06:24]     Loading Gamemode... ( GTA FANTASYZING )   
+[10:06:24] ===============================================
+[10:06:24]  
+[10:06:24] Number of vehicle models: 0
+[10:06:39] [connection] 127.0.0.1:56482 requests connection cookie.
+[10:06:40] [connection] incoming connection: 127.0.0.1:56482 id: 0
+[10:06:40] [join] ADMIN has joined the server (0:127.0.0.1)
+[10:06:40] MySQL:Players ADMIN have SQLID = 0
+[10:06:47] ADMIN has logged in.
+[10:06:47] ADMIN has logged in.
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[10:09:32] filterscripts = ""  (string)
+[10:09:32] 
+[10:09:32] Server Plugins
+[10:09:32] --------------
+[10:09:32]  Loading plugin: xStreamer
+[10:09:32] xStreamer plugin loaded
+[10:09:32]   Loaded.
+[10:09:32]  Loading plugin: mysql
+[10:09:32] 
+
+  > MySQL plugin R5 successfully loaded.
+
+[10:09:32]   Loaded.
+[10:09:32]  Loaded 2 plugins.
+
+[10:09:32] 
+[10:09:32] Ban list
+[10:09:32] --------
+[10:09:32]  Loaded: samp.ban
+[10:09:32] 
+[10:09:32] 
+[10:09:32] Filterscripts
+[10:09:32] ---------------
+[10:09:32]   Loaded 0 filterscripts.
+
+[10:09:32] MYSQL: Connecting...
+[10:09:32] MYSQL: Connection successful.
+[10:09:32]  
+[10:09:32] ===============================================
+[10:09:32]     Loading Gamemode... ( GTA FANTASYZING )   
+[10:09:32] ===============================================
+[10:09:32]  
+[10:09:32] Number of vehicle models: 0
+[10:09:49] [connection] 127.0.0.1:63694 requests connection cookie.
+[10:09:50] [connection] incoming connection: 127.0.0.1:63694 id: 0
+[10:09:51] [join] ADMIN has joined the server (0:127.0.0.1)
+[10:09:51] MySQL:Players ADMIN have SQLID = 0
+[10:09:55] ADMIN has logged in.
+[10:09:55] ADMIN has logged in.
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[23:48:18] filterscripts = ""  (string)
+[23:48:18] 
+[23:48:18] Server Plugins
+[23:48:18] --------------
+[23:48:18]  Loading plugin: xStreamer
+[23:48:18] xStreamer plugin loaded
+[23:48:18]   Loaded.
+[23:48:18]  Loading plugin: mysql
+[23:48:18] 
+
+  > MySQL plugin R5 successfully loaded.
+
+[23:48:18]   Loaded.
+[23:48:18]  Loaded 2 plugins.
+
+[23:48:18] 
+[23:48:18] Ban list
+[23:48:18] --------
+[23:48:18]  Loaded: samp.ban
+[23:48:18] 
+[23:48:18] 
+[23:48:18] Filterscripts
+[23:48:18] ---------------
+[23:48:18]   Loaded 0 filterscripts.
+
+[23:48:18] MYSQL: Connecting...
+[23:48:18] MYSQL: Connection successful.
+[23:48:18]  
+[23:48:18] ===============================================
+[23:48:18]     Loading Gamemode... ( GTA FANTASYZING )   
+[23:48:18] ===============================================
+[23:48:18]  
+[23:48:18] Number of vehicle models: 0
+[23:48:42] [connection] 127.0.0.1:53437 requests connection cookie.
+[23:48:43] [connection] incoming connection: 127.0.0.1:53437 id: 0
+[23:48:43] [join] ADMIN has joined the server (0:127.0.0.1)
+[23:48:43] MySQL:Players ADMIN have SQLID = 0
+[23:48:47] ADMIN has logged in.
+[23:48:47] ADMIN has logged in.
+[23:53:20] ADMIN has left the Server [Quit]
+[23:53:20] [part] ADMIN has left the server (0:1)
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[23:59:26] filterscripts = ""  (string)
+[23:59:26] 
+[23:59:26] Server Plugins
+[23:59:26] --------------
+[23:59:26]  Loading plugin: xStreamer
+[23:59:26] xStreamer plugin loaded
+[23:59:26]   Loaded.
+[23:59:26]  Loading plugin: mysql
+[23:59:26] 
+
+  > MySQL plugin R5 successfully loaded.
+
+[23:59:26]   Loaded.
+[23:59:26]  Loaded 2 plugins.
+
+[23:59:26] 
+[23:59:26] Ban list
+[23:59:26] --------
+[23:59:26]  Loaded: samp.ban
+[23:59:26] 
+[23:59:26] 
+[23:59:26] Filterscripts
+[23:59:26] ---------------
+[23:59:26]   Loaded 0 filterscripts.
+
+[23:59:26] MYSQL: Connecting...
+[23:59:26] MYSQL: Connection successful.
+[23:59:26]  
+[23:59:26] ===============================================
+[23:59:26]     Loading Gamemode... ( GTA FANTASYZING )   
+[23:59:26] ===============================================
+[23:59:26]  
+[23:59:26] Number of vehicle models: 0
+[23:59:42] [connection] 127.0.0.1:54940 requests connection cookie.
+[23:59:43] [connection] incoming connection: 127.0.0.1:54940 id: 0
+[23:59:43] [join] ADMIN has joined the server (0:127.0.0.1)
+[23:59:43] MySQL:Players ADMIN have SQLID = 0
+[23:59:48] ADMIN has logged in.
+[23:59:48] ADMIN has logged in.
+[00:01:28] [chat] [ADMIN]: y
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[00:09:19] filterscripts = ""  (string)
+[00:09:19] 
+[00:09:19] Server Plugins
+[00:09:19] --------------
+[00:09:19]  Loading plugin: xStreamer
+[00:09:19] xStreamer plugin loaded
+[00:09:19]   Loaded.
+[00:09:19]  Loading plugin: mysql
+[00:09:19] 
+
+  > MySQL plugin R5 successfully loaded.
+
+[00:09:19]   Loaded.
+[00:09:19]  Loaded 2 plugins.
+
+[00:09:19] 
+[00:09:19] Ban list
+[00:09:19] --------
+[00:09:19]  Loaded: samp.ban
+[00:09:19] 
+[00:09:19] 
+[00:09:19] Filterscripts
+[00:09:19] ---------------
+[00:09:19]   Loaded 0 filterscripts.
+
+[00:09:19] MYSQL: Connecting...
+[00:09:19] MYSQL: Connection successful.
+[00:09:19]  
+[00:09:19] ===============================================
+[00:09:19]     Loading Gamemode... ( GTA FANTASYZING )   
+[00:09:19] ===============================================
+[00:09:19]  
+[00:09:19] Number of vehicle models: 0
+[00:09:37] [connection] 127.0.0.1:52236 requests connection cookie.
+[00:09:38] [connection] incoming connection: 127.0.0.1:52236 id: 0
+[00:09:38] [join] ADMIN has joined the server (0:127.0.0.1)
+[00:09:38] MySQL:Players ADMIN have SQLID = 0
+[00:09:42] ADMIN has logged in.
+[00:09:42] ADMIN has logged in.
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[00:16:18] filterscripts = ""  (string)
+[00:16:18] 
+[00:16:18] Server Plugins
+[00:16:18] --------------
+[00:16:18]  Loading plugin: xStreamer
+[00:16:18] xStreamer plugin loaded
+[00:16:18]   Loaded.
+[00:16:18]  Loading plugin: mysql
+[00:16:18] 
+
+  > MySQL plugin R5 successfully loaded.
+
+[00:16:18]   Loaded.
+[00:16:18]  Loaded 2 plugins.
+
+[00:16:18] 
+[00:16:18] Ban list
+[00:16:18] --------
+[00:16:18]  Loaded: samp.ban
+[00:16:18] 
+[00:16:18] 
+[00:16:18] Filterscripts
+[00:16:18] ---------------
+[00:16:18]   Loaded 0 filterscripts.
+
+[00:16:18] MYSQL: Connecting...
+[00:16:18] MYSQL: Connection successful.
+[00:16:18]  
+[00:16:18] ===============================================
+[00:16:18]     Loading Gamemode... ( GTA FANTASYZING )   
+[00:16:18] ===============================================
+[00:16:18]  
+[00:16:18] Number of vehicle models: 0
+[00:16:35] [connection] 127.0.0.1:59480 requests connection cookie.
+[00:16:36] [connection] incoming connection: 127.0.0.1:59480 id: 0
+[00:16:36] [join] ADMIN has joined the server (0:127.0.0.1)
+[00:16:36] MySQL:Players ADMIN have SQLID = 0
+[00:16:40] ADMIN has logged in.
+[00:16:40] ADMIN has logged in.
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[00:20:22] filterscripts = ""  (string)
+[00:20:22] 
+[00:20:22] Server Plugins
+[00:20:22] --------------
+[00:20:22]  Loading plugin: xStreamer
+[00:20:22] xStreamer plugin loaded
+[00:20:22]   Loaded.
+[00:20:22]  Loading plugin: mysql
+[00:20:22] 
+
+  > MySQL plugin R5 successfully loaded.
+
+[00:20:22]   Loaded.
+[00:20:22]  Loaded 2 plugins.
+
+[00:20:22] 
+[00:20:22] Ban list
+[00:20:22] --------
+[00:20:22]  Loaded: samp.ban
+[00:20:22] 
+[00:20:22] 
+[00:20:22] Filterscripts
+[00:20:22] ---------------
+[00:20:22]   Loaded 0 filterscripts.
+
+[00:20:22] MYSQL: Connecting...
+[00:20:22] MYSQL: Connection successful.
+[00:20:22]  
+[00:20:22] ===============================================
+[00:20:22]     Loading Gamemode... ( GTA FANTASYZING )   
+[00:20:22] ===============================================
+[00:20:22]  
+[00:20:22] Number of vehicle models: 0
+[00:20:25] [connection] 127.0.0.1:49395 requests connection cookie.
+[00:20:26] [connection] incoming connection: 127.0.0.1:49395 id: 0
+[00:20:26] [join] ADMIN has joined the server (0:127.0.0.1)
+[00:20:26] MySQL:Players ADMIN have SQLID = 0
+[00:20:31] ADMIN has logged in.
+[00:20:31] ADMIN has logged in.
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[00:21:42] filterscripts = ""  (string)
+[00:21:42] 
+[00:21:42] Server Plugins
+[00:21:42] --------------
+[00:21:42]  Loading plugin: xStreamer
+[00:21:42] xStreamer plugin loaded
+[00:21:42]   Loaded.
+[00:21:42]  Loading plugin: mysql
+[00:21:42] 
+
+  > MySQL plugin R5 successfully loaded.
+
+[00:21:42]   Loaded.
+[00:21:42]  Loaded 2 plugins.
+
+[00:21:42] 
+[00:21:42] Ban list
+[00:21:42] --------
+[00:21:42]  Loaded: samp.ban
+[00:21:42] 
+[00:21:42] 
+[00:21:42] Filterscripts
+[00:21:42] ---------------
+[00:21:42]   Loaded 0 filterscripts.
+
+[00:21:42] MYSQL: Connecting...
+[00:21:42] MYSQL: Connection successful.
+[00:21:42]  
+[00:21:42] ===============================================
+[00:21:42]     Loading Gamemode... ( GTA FANTASYZING )   
+[00:21:42] ===============================================
+[00:21:42]  
+[00:21:42] Number of vehicle models: 0
+[00:21:54] [connection] 127.0.0.1:60597 requests connection cookie.
+[00:21:55] [connection] incoming connection: 127.0.0.1:60597 id: 0
+[00:21:55] [join] ADMIN has joined the server (0:127.0.0.1)
+[00:21:55] MySQL:Players ADMIN have SQLID = 0
+[00:21:59] ADMIN has logged in.
+[00:21:59] ADMIN has logged in.
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[00:22:28] filterscripts = ""  (string)
+[00:22:28] 
+[00:22:28] Server Plugins
+[00:22:28] --------------
+[00:22:28]  Loading plugin: xStreamer
+[00:22:28] xStreamer plugin loaded
+[00:22:28]   Loaded.
+[00:22:28]  Loading plugin: mysql
+[00:22:28] 
+
+  > MySQL plugin R5 successfully loaded.
+
+[00:22:28]   Loaded.
+[00:22:28]  Loaded 2 plugins.
+
+[00:22:28] 
+[00:22:28] Ban list
+[00:22:28] --------
+[00:22:28]  Loaded: samp.ban
+[00:22:28] 
+[00:22:28] 
+[00:22:28] Filterscripts
+[00:22:28] ---------------
+[00:22:28]   Loaded 0 filterscripts.
+
+[00:22:28] MYSQL: Connecting...
+[00:22:28] MYSQL: Connection successful.
+[00:22:28]  
+[00:22:28] ===============================================
+[00:22:28]     Loading Gamemode... ( GTA FANTASYZING )   
+[00:22:28] ===============================================
+[00:22:28]  
+[00:22:28] Number of vehicle models: 0
+[00:22:50] [connection] 127.0.0.1:49653 requests connection cookie.
+[00:22:51] [connection] incoming connection: 127.0.0.1:49653 id: 0
+[00:22:52] [join] ADMIN has joined the server (0:127.0.0.1)
+[00:22:52] MySQL:Players ADMIN have SQLID = 0
+[00:22:56] ADMIN has logged in.
+[00:22:56] ADMIN has logged in.
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[00:25:07] filterscripts = ""  (string)
+[00:25:07] 
+[00:25:07] Server Plugins
+[00:25:07] --------------
+[00:25:07]  Loading plugin: xStreamer
+[00:25:07] xStreamer plugin loaded
+[00:25:07]   Loaded.
+[00:25:07]  Loading plugin: mysql
+[00:25:07] 
+
+  > MySQL plugin R5 successfully loaded.
+
+[00:25:07]   Loaded.
+[00:25:07]  Loaded 2 plugins.
+
+[00:25:07] 
+[00:25:07] Ban list
+[00:25:07] --------
+[00:25:07]  Loaded: samp.ban
+[00:25:07] 
+[00:25:07] 
+[00:25:07] Filterscripts
+[00:25:07] ---------------
+[00:25:07]   Loaded 0 filterscripts.
+
+[00:25:07] MYSQL: Connecting...
+[00:25:07] MYSQL: Connection successful.
+[00:25:07]  
+[00:25:07] ===============================================
+[00:25:07]     Loading Gamemode... ( GTA FANTASYZING )   
+[00:25:07] ===============================================
+[00:25:07]  
+[00:25:07] Number of vehicle models: 0
+[00:25:16] [connection] 127.0.0.1:60847 requests connection cookie.
+[00:25:17] [connection] incoming connection: 127.0.0.1:60847 id: 0
+[00:25:17] [join] ADMIN has joined the server (0:127.0.0.1)
+[00:25:17] MySQL:Players ADMIN have SQLID = 0
+[00:25:22] ADMIN has logged in.
+[00:25:22] ADMIN has logged in.
+[00:25:37] ADMIN has left the Server [Quit]
+[00:25:49] MYSQL: Connecting...
+[00:25:49] MYSQL: Connection successful.
+[00:25:49]  
+[00:25:49] ===============================================
+[00:25:49]     Loading Gamemode... ( GTA FANTASYZING )   
+[00:25:49] ===============================================
+[00:25:49]  
+[00:25:49] Number of vehicle models: 0
+[00:25:49] MySQL:Players ADMIN have SQLID = 0
+[00:25:53] ADMIN has logged in.
+[00:25:53] ADMIN has logged in.
+[00:27:29] ADMIN has left the Server [Quit]
+[00:27:41] MYSQL: Connecting...
+[00:27:41] MYSQL: Connection successful.
+[00:27:41]  
+[00:27:41] ===============================================
+[00:27:41]     Loading Gamemode... ( GTA FANTASYZING )   
+[00:27:41] ===============================================
+[00:27:41]  
+[00:27:41] Number of vehicle models: 0
+[00:27:41] MySQL:Players ADMIN have SQLID = 0
+[00:27:45] ADMIN has logged in.
+[00:27:45] ADMIN has logged in.
+[00:31:24] ADMIN has left the Server [Quit]
+[00:31:36] MYSQL: Connecting...
+[00:31:36] MYSQL: Connection successful.
+[00:31:36]  
+[00:31:36] ===============================================
+[00:31:36]     Loading Gamemode... ( GTA FANTASYZING )   
+[00:31:36] ===============================================
+[00:31:36]  
+[00:31:36] Number of vehicle models: 0
+[00:31:36] MySQL:Players ADMIN have SQLID = 0
+[00:31:42] ADMIN has logged in.
+[00:31:42] ADMIN has logged in.
+[00:31:57] ADMIN has left the Server [Quit]
+[00:32:09] MYSQL: Connecting...
+[00:32:09] MYSQL: Connection successful.
+[00:32:09]  
+[00:32:09] ===============================================
+[00:32:09]     Loading Gamemode... ( GTA FANTASYZING )   
+[00:32:09] ===============================================
+[00:32:09]  
+[00:32:09] Number of vehicle models: 0
+[00:32:09] MySQL:Players ADMIN have SQLID = 0
+[00:32:19] ADMIN has left the Server [Crashed]
+[00:32:19] [part] ADMIN has left the server (0:0)
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[21:50:28] filterscripts = ""  (string)
+[21:50:28] 
+[21:50:28] Server Plugins
+[21:50:28] --------------
+[21:50:28]  Loading plugin: xStreamer
+[21:50:28] xStreamer plugin loaded
+[21:50:28]   Loaded.
+[21:50:28]  Loading plugin: mysql
+[21:50:28] 
+
+  > MySQL plugin R5 successfully loaded.
+
+[21:50:28]   Loaded.
+[21:50:28]  Loaded 2 plugins.
+
+[21:50:28] 
+[21:50:28] Ban list
+[21:50:28] --------
+[21:50:28]  Loaded: samp.ban
+[21:50:28] 
+[21:50:28] 
+[21:50:28] Filterscripts
+[21:50:28] ---------------
+[21:50:28]   Loaded 0 filterscripts.
+
+[21:50:28] MYSQL: Connecting...
+[21:50:28] MYSQL: Connection successful.
+[21:50:28]  
+[21:50:28] ===============================================
+[21:50:28]     Loading Gamemode... ( GTA FANTASYZING )   
+[21:50:28] ===============================================
+[21:50:28]  
+[21:50:28] Number of vehicle models: 0
+[21:50:48] [connection] 127.0.0.1:59889 requests connection cookie.
+[21:50:49] [connection] incoming connection: 127.0.0.1:59889 id: 0
+[21:50:49] [join] ADMIN has joined the server (0:127.0.0.1)
+[21:50:49] MySQL:Players ADMIN have SQLID = 0
+[21:50:54] ADMIN has logged in.
+[21:50:54] ADMIN has logged in.
+[21:51:00] [chat] [ADMIN]: .
+[21:57:21] ADMIN has left the Server [Quit]
+[21:57:21] [part] ADMIN has left the server (0:1)
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[22:22:10] filterscripts = ""  (string)
+[22:22:10] 
+[22:22:10] Server Plugins
+[22:22:10] --------------
+[22:22:10]  Loading plugin: xStreamer
+[22:22:10] xStreamer plugin loaded
+[22:22:10]   Loaded.
+[22:22:10]  Loading plugin: mysql
+[22:22:10] 
+
+  > MySQL plugin R5 successfully loaded.
+
+[22:22:10]   Loaded.
+[22:22:10]  Loaded 2 plugins.
+
+[22:22:10] 
+[22:22:10] Ban list
+[22:22:10] --------
+[22:22:10]  Loaded: samp.ban
+[22:22:10] 
+[22:22:10] 
+[22:22:10] Filterscripts
+[22:22:10] ---------------
+[22:22:10]   Loaded 0 filterscripts.
+
+[22:22:10] MYSQL: Connecting...
+[22:22:10] MYSQL: Connection successful.
+[22:22:10]  
+[22:22:10] ===============================================
+[22:22:10]     Loading Gamemode... ( GTA FANTASYZING )   
+[22:22:10] ===============================================
+[22:22:10]  
+[22:22:10] Number of vehicle models: 0
+[22:23:04] [connection] 127.0.0.1:61376 requests connection cookie.
+[22:23:05] [connection] incoming connection: 127.0.0.1:61376 id: 0
+[22:23:05] [join] ADMIN has joined the server (0:127.0.0.1)
+[22:23:05] MySQL:Players ADMIN have SQLID = 0
+[22:23:11] ADMIN has logged in.
+[22:23:11] ADMIN has logged in.
+[22:35:00] ADMIN has left the Server [Quit]
+[22:35:00] [part] ADMIN has left the server (0:1)
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[20:51:26] filterscripts = ""  (string)
+[20:51:26] 
+[20:51:26] Server Plugins
+[20:51:26] --------------
+[20:51:26]  Loading plugin: xStreamer
+[20:51:26] xStreamer plugin loaded
+[20:51:26]   Loaded.
+[20:51:26]  Loading plugin: mysql
+[20:51:26] 
+
+  > MySQL plugin R5 successfully loaded.
+
+[20:51:26]   Loaded.
+[20:51:26]  Loaded 2 plugins.
+
+[20:51:26] 
+[20:51:26] Ban list
+[20:51:26] --------
+[20:51:26]  Loaded: samp.ban
+[20:51:26] 
+[20:51:26] 
+[20:51:26] Filterscripts
+[20:51:26] ---------------
+[20:51:26]   Loaded 0 filterscripts.
+
+[20:51:26] MYSQL: Connecting...
+[20:51:26] MYSQL: Connection successful.
+[20:51:26]  
+[20:51:26] ===============================================
+[20:51:26]     Loading Gamemode... ( GTA FANTASYZING )   
+[20:51:26] ===============================================
+[20:51:26]  
+[20:51:26] Number of vehicle models: 0
+[20:51:49] [connection] 127.0.0.1:62443 requests connection cookie.
+[20:51:50] [connection] incoming connection: 127.0.0.1:62443 id: 0
+[20:51:50] [join] ADMIN has joined the server (0:127.0.0.1)
+[20:51:50] MySQL:Players ADMIN have SQLID = 0
+[20:51:57] ADMIN has logged in.
+[20:51:57] ADMIN has logged in.
+[20:54:51] ADMIN has left the Server [Quit]
+[20:55:03] MYSQL: Connecting...
+[20:55:03] MYSQL: Connection successful.
+[20:55:03]  
+[20:55:03] ===============================================
+[20:55:03]     Loading Gamemode... ( GTA FANTASYZING )   
+[20:55:03] ===============================================
+[20:55:03]  
+[20:55:03] Number of vehicle models: 0
+[20:55:03] MySQL:Players ADMIN have SQLID = 0
+[20:55:07] ADMIN has logged in.
+[20:55:07] ADMIN has logged in.
+[20:57:15] ADMIN has left the Server [Quit]
+[20:57:27] MYSQL: Connecting...
+[20:57:27] MYSQL: Connection successful.
+[20:57:27]  
+[20:57:27] ===============================================
+[20:57:27]     Loading Gamemode... ( GTA FANTASYZING )   
+[20:57:27] ===============================================
+[20:57:27]  
+[20:57:27] Number of vehicle models: 0
+[20:57:27] MySQL:Players ADMIN have SQLID = 0
+[20:57:35] ADMIN has logged in.
+[20:57:35] ADMIN has logged in.
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[20:59:22] filterscripts = ""  (string)
+[20:59:22] 
+[20:59:22] Server Plugins
+[20:59:22] --------------
+[20:59:22]  Loading plugin: xStreamer
+[20:59:22] xStreamer plugin loaded
+[20:59:22]   Loaded.
+[20:59:22]  Loading plugin: mysql
+[20:59:22] 
+
+  > MySQL plugin R5 successfully loaded.
+
+[20:59:22]   Loaded.
+[20:59:22]  Loaded 2 plugins.
+
+[20:59:22] 
+[20:59:22] Ban list
+[20:59:22] --------
+[20:59:22]  Loaded: samp.ban
+[20:59:22] 
+[20:59:22] 
+[20:59:22] Filterscripts
+[20:59:22] ---------------
+[20:59:22]   Loaded 0 filterscripts.
+
+[20:59:22] MYSQL: Connecting...
+[20:59:22] MYSQL: Connection successful.
+[20:59:22]  
+[20:59:22] ===============================================
+[20:59:22]     Loading Gamemode... ( GTA FANTASYZING )   
+[20:59:22] ===============================================
+[20:59:22]  
+[20:59:22] Number of vehicle models: 0
+[20:59:42] [connection] 127.0.0.1:57193 requests connection cookie.
+[20:59:43] [connection] incoming connection: 127.0.0.1:57193 id: 0
+[20:59:43] [join] ADMIN has joined the server (0:127.0.0.1)
+[20:59:43] MySQL:Players ADMIN have SQLID = 0
+[20:59:50] ADMIN has logged in.
+[20:59:50] ADMIN has logged in.
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[21:01:36] filterscripts = ""  (string)
+[21:01:36] 
+[21:01:36] Server Plugins
+[21:01:36] --------------
+[21:01:36]  Loading plugin: xStreamer
+[21:01:36] xStreamer plugin loaded
+[21:01:36]   Loaded.
+[21:01:36]  Loading plugin: mysql
+[21:01:36] 
+
+  > MySQL plugin R5 successfully loaded.
+
+[21:01:36]   Loaded.
+[21:01:36]  Loaded 2 plugins.
+
+[21:01:36] 
+[21:01:36] Ban list
+[21:01:36] --------
+[21:01:36]  Loaded: samp.ban
+[21:01:36] 
+[21:01:36] 
+[21:01:36] Filterscripts
+[21:01:36] ---------------
+[21:01:36]   Loaded 0 filterscripts.
+
+[21:01:36] MYSQL: Connecting...
+[21:01:36] MYSQL: Connection successful.
+[21:01:36]  
+[21:01:36] ===============================================
+[21:01:36]     Loading Gamemode... ( GTA FANTASYZING )   
+[21:01:36] ===============================================
+[21:01:36]  
+[21:01:36] Number of vehicle models: 0
+[21:01:44] [connection] 127.0.0.1:60465 requests connection cookie.
+[21:01:45] [connection] incoming connection: 127.0.0.1:60465 id: 0
+[21:01:45] [join] ADMIN has joined the server (0:127.0.0.1)
+[21:01:45] MySQL:Players ADMIN have SQLID = 0
+[21:01:52] ADMIN has logged in.
+[21:01:52] ADMIN has logged in.
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[21:04:15] filterscripts = ""  (string)
+[21:04:15] 
+[21:04:15] Server Plugins
+[21:04:15] --------------
+[21:04:15]  Loading plugin: xStreamer
+[21:04:15] xStreamer plugin loaded
+[21:04:15]   Loaded.
+[21:04:15]  Loading plugin: mysql
+[21:04:15] 
+
+  > MySQL plugin R5 successfully loaded.
+
+[21:04:15]   Loaded.
+[21:04:15]  Loaded 2 plugins.
+
+[21:04:15] 
+[21:04:15] Ban list
+[21:04:15] --------
+[21:04:15]  Loaded: samp.ban
+[21:04:15] 
+[21:04:15] 
+[21:04:15] Filterscripts
+[21:04:15] ---------------
+[21:04:15]   Loaded 0 filterscripts.
+
+[21:04:15] MYSQL: Connecting...
+[21:04:15] MYSQL: Connection successful.
+[21:04:15]  
+[21:04:15] ===============================================
+[21:04:15]     Loading Gamemode... ( GTA FANTASYZING )   
+[21:04:15] ===============================================
+[21:04:15]  
+[21:04:15] Number of vehicle models: 0
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[21:04:15] filterscripts = ""  (string)
+[21:04:15] 
+[21:04:15] Server Plugins
+[21:04:15] --------------
+[21:04:15]  Loading plugin: xStreamer
+[21:04:15] xStreamer plugin loaded
+[21:04:15]   Loaded.
+[21:04:15]  Loading plugin: mysql
+[21:04:15] 
+
+  > MySQL plugin R5 successfully loaded.
+
+[21:04:15]   Loaded.
+[21:04:15]  Loaded 2 plugins.
+
+[21:04:15] 
+[21:04:15] Ban list
+[21:04:15] --------
+[21:04:15]  Loaded: samp.ban
+[21:04:15] 
+[21:04:15] 
+[21:04:15] Filterscripts
+[21:04:15] ---------------
+[21:04:15]   Loaded 0 filterscripts.
+
+[21:04:15] MYSQL: Connecting...
+[21:04:15] MYSQL: Connection successful.
+[21:04:15]  
+[21:04:15] ===============================================
+[21:04:15]     Loading Gamemode... ( GTA FANTASYZING )   
+[21:04:15] ===============================================
+[21:04:15]  
+[21:04:15] Number of vehicle models: 0
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[21:04:19] filterscripts = ""  (string)
+[21:04:19] 
+[21:04:19] Server Plugins
+[21:04:19] --------------
+[21:04:19]  Loading plugin: xStreamer
+[21:04:19] xStreamer plugin loaded
+[21:04:19]   Loaded.
+[21:04:19]  Loading plugin: mysql
+[21:04:19] 
+
+  > MySQL plugin R5 successfully loaded.
+
+[21:04:19]   Loaded.
+[21:04:19]  Loaded 2 plugins.
+
+[21:04:19] 
+[21:04:19] Ban list
+[21:04:19] --------
+[21:04:19]  Loaded: samp.ban
+[21:04:19] 
+[21:04:19] 
+[21:04:19] Filterscripts
+[21:04:19] ---------------
+[21:04:19]   Loaded 0 filterscripts.
+
+[21:04:19] MYSQL: Connecting...
+[21:04:19] MYSQL: Connection successful.
+[21:04:19]  
+[21:04:19] ===============================================
+[21:04:19]     Loading Gamemode... ( GTA FANTASYZING )   
+[21:04:19] ===============================================
+[21:04:19]  
+[21:04:19] Number of vehicle models: 0
+[21:04:31] [connection] 127.0.0.1:55204 requests connection cookie.
+[21:04:32] [connection] incoming connection: 127.0.0.1:55204 id: 0
+[21:04:33] [join] ADMIN has joined the server (0:127.0.0.1)
+[21:04:33] MySQL:Players ADMIN have SQLID = 0
+[21:04:39] ADMIN has logged in.
+[21:04:39] ADMIN has logged in.
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[21:05:40] filterscripts = ""  (string)
+[21:05:40] 
+[21:05:40] Server Plugins
+[21:05:40] --------------
+[21:05:40]  Loading plugin: xStreamer
+[21:05:40] xStreamer plugin loaded
+[21:05:40]   Loaded.
+[21:05:40]  Loading plugin: mysql
+[21:05:40] 
+
+  > MySQL plugin R5 successfully loaded.
+
+[21:05:40]   Loaded.
+[21:05:40]  Loaded 2 plugins.
+
+[21:05:40] 
+[21:05:40] Ban list
+[21:05:40] --------
+[21:05:40]  Loaded: samp.ban
+[21:05:40] 
+[21:05:40] 
+[21:05:40] Filterscripts
+[21:05:40] ---------------
+[21:05:40]   Loaded 0 filterscripts.
+
+[21:05:40] MYSQL: Connecting...
+[21:05:40] MYSQL: Connection successful.
+[21:05:40]  
+[21:05:40] ===============================================
+[21:05:40]     Loading Gamemode... ( GTA FANTASYZING )   
+[21:05:40] ===============================================
+[21:05:40]  
+[21:05:40] Number of vehicle models: 0
+[21:05:48] [connection] 127.0.0.1:62530 requests connection cookie.
+[21:05:49] [connection] incoming connection: 127.0.0.1:62530 id: 0
+[21:05:50] [join] ADMIN has joined the server (0:127.0.0.1)
+[21:05:50] MySQL:Players ADMIN have SQLID = 0
+[21:05:56] ADMIN has logged in.
+[21:05:56] ADMIN has logged in.
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[21:08:06] filterscripts = ""  (string)
+[21:08:06] 
+[21:08:06] Server Plugins
+[21:08:06] --------------
+[21:08:06]  Loading plugin: xStreamer
+[21:08:06] xStreamer plugin loaded
+[21:08:06]   Loaded.
+[21:08:06]  Loading plugin: mysql
+[21:08:06] 
+
+  > MySQL plugin R5 successfully loaded.
+
+[21:08:06]   Loaded.
+[21:08:06]  Loaded 2 plugins.
+
+[21:08:06] 
+[21:08:06] Ban list
+[21:08:06] --------
+[21:08:06]  Loaded: samp.ban
+[21:08:06] 
+[21:08:06] 
+[21:08:06] Filterscripts
+[21:08:06] ---------------
+[21:08:06]   Loaded 0 filterscripts.
+
+[21:08:06] MYSQL: Connecting...
+[21:08:06] MYSQL: Connection successful.
+[21:08:06]  
+[21:08:06] ===============================================
+[21:08:06]     Loading Gamemode... ( GTA FANTASYZING )   
+[21:08:06] ===============================================
+[21:08:06]  
+[21:08:06] Number of vehicle models: 0
+[21:08:19] [connection] 127.0.0.1:54804 requests connection cookie.
+[21:08:20] [connection] incoming connection: 127.0.0.1:54804 id: 0
+[21:08:20] [join] ADMIN has joined the server (0:127.0.0.1)
+[21:08:20] MySQL:Players ADMIN have SQLID = 0
+[21:08:26] ADMIN has logged in.
+[21:08:26] ADMIN has logged in.
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[21:12:40] filterscripts = ""  (string)
+[21:12:40] 
+[21:12:40] Server Plugins
+[21:12:40] --------------
+[21:12:40]  Loading plugin: xStreamer
+[21:12:40] xStreamer plugin loaded
+[21:12:40]   Loaded.
+[21:12:40]  Loading plugin: mysql
+[21:12:40] 
+
+  > MySQL plugin R5 successfully loaded.
+
+[21:12:40]   Loaded.
+[21:12:40]  Loaded 2 plugins.
+
+[21:12:40] 
+[21:12:40] Ban list
+[21:12:40] --------
+[21:12:40]  Loaded: samp.ban
+[21:12:40] 
+[21:12:40] 
+[21:12:40] Filterscripts
+[21:12:40] ---------------
+[21:12:40]   Loaded 0 filterscripts.
+
+[21:12:40] MYSQL: Connecting...
+[21:12:40] MYSQL: Connection successful.
+[21:12:40]  
+[21:12:40] ===============================================
+[21:12:40]     Loading Gamemode... ( GTA FANTASYZING )   
+[21:12:40] ===============================================
+[21:12:40]  
+[21:12:40] Number of vehicle models: 0
+[21:12:52] [connection] 127.0.0.1:63679 requests connection cookie.
+[21:12:53] [connection] incoming connection: 127.0.0.1:63679 id: 0
+[21:12:53] [join] ADMIN has joined the server (0:127.0.0.1)
+[21:12:53] MySQL:Players ADMIN have SQLID = 0
+[21:13:01] ADMIN has logged in.
+[21:13:01] ADMIN has logged in.
+[21:37:31] ADMIN has left the Server [Quit]
+[21:37:31] [part] ADMIN has left the server (0:1)
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[21:00:22] filterscripts = ""  (string)
+[21:00:22] 
+[21:00:22] Server Plugins
+[21:00:22] --------------
+[21:00:22]  Loading plugin: xStreamer
+[21:00:22] xStreamer plugin loaded
+[21:00:22]   Loaded.
+[21:00:22]  Loading plugin: mysql
+[21:00:22] 
+
+  > MySQL plugin R5 successfully loaded.
+
+[21:00:22]   Loaded.
+[21:00:22]  Loaded 2 plugins.
+
+[21:00:22] 
+[21:00:22] Ban list
+[21:00:22] --------
+[21:00:22]  Loaded: samp.ban
+[21:00:22] 
+[21:00:22] 
+[21:00:22] Filterscripts
+[21:00:22] ---------------
+[21:00:22]   Loaded 0 filterscripts.
+
+[21:00:22] MYSQL: Connecting...
+[21:00:22] MYSQL: Connection successful.
+[21:00:22]  
+[21:00:22] ===============================================
+[21:00:22]     Loading Gamemode... ( GTA FANTASYZING )   
+[21:00:22] ===============================================
+[21:00:22]  
+[21:00:22] Number of vehicle models: 0
+[21:00:41] [connection] 127.0.0.1:53906 requests connection cookie.
+[21:00:42] [connection] incoming connection: 127.0.0.1:53906 id: 0
+[21:00:42] [join] ADMIN has joined the server (0:127.0.0.1)
+[21:00:42] MySQL:Players ADMIN have SQLID = 0
+[21:00:48] ADMIN has logged in.
+[21:00:48] ADMIN has logged in.
+[21:02:32] [chat] [ADMIN]: asfd
+[21:11:04] ADMIN has left the Server [Quit]
+[21:11:16] MYSQL: Connecting...
+[21:11:16] MYSQL: Connection successful.
+[21:11:16]  
+[21:11:16] ===============================================
+[21:11:16]     Loading Gamemode... ( GTA FANTASYZING )   
+[21:11:16] ===============================================
+[21:11:16]  
+[21:11:16] Number of vehicle models: 0
+[21:11:16] MySQL:Players ADMIN have SQLID = 0
+[21:11:20] ADMIN has logged in.
+[21:11:20] ADMIN has logged in.
+[21:14:00] [chat] [ADMIN]: h
+[21:19:42] [chat] [ADMIN]: h
+[21:19:58] ADMIN has left the Server [Quit]
+[21:20:10] MYSQL: Connecting...
+[21:20:10] MYSQL: Connection successful.
+[21:20:10]  
+[21:20:10] ===============================================
+[21:20:10]     Loading Gamemode... ( GTA FANTASYZING )   
+[21:20:10] ===============================================
+[21:20:10]  
+[21:20:10] Number of vehicle models: 0
+[21:20:10] MySQL:Players ADMIN have SQLID = 0
+[21:20:15] ADMIN has logged in.
+[21:20:15] ADMIN has logged in.
+[21:22:31] ADMIN has left the Server [Quit]
+[21:22:43] MYSQL: Connecting...
+[21:22:43] MYSQL: Connection successful.
+[21:22:43]  
+[21:22:43] ===============================================
+[21:22:43]     Loading Gamemode... ( GTA FANTASYZING )   
+[21:22:43] ===============================================
+[21:22:43]  
+[21:22:43] Number of vehicle models: 0
+[21:22:43] MySQL:Players ADMIN have SQLID = 0
+[21:22:47] ADMIN has logged in.
+[21:22:47] ADMIN has logged in.
+[21:28:20] ADMIN has left the Server [Quit]
+[21:28:32] MYSQL: Connecting...
+[21:28:32] MYSQL: Connection successful.
+[21:28:32]  
+[21:28:32] ===============================================
+[21:28:32]     Loading Gamemode... ( GTA FANTASYZING )   
+[21:28:32] ===============================================
+[21:28:32]  
+[21:28:32] Number of vehicle models: 0
+[21:28:32] MySQL:Players ADMIN have SQLID = 0
+[21:28:36] ADMIN has logged in.
+[21:28:36] ADMIN has logged in.
+[21:29:58] ADMIN has left the Server [Quit]
+[21:30:10] MYSQL: Connecting...
+[21:30:10] MYSQL: Connection successful.
+[21:30:10]  
+[21:30:10] ===============================================
+[21:30:10]     Loading Gamemode... ( GTA FANTASYZING )   
+[21:30:10] ===============================================
+[21:30:10]  
+[21:30:10] Number of vehicle models: 0
+[21:30:10] MySQL:Players ADMIN have SQLID = 0
+[21:30:15] ADMIN has logged in.
+[21:30:15] ADMIN has logged in.
+[21:32:43] ADMIN has left the Server [Quit]
+[21:32:55] MYSQL: Connecting...
+[21:32:55] MYSQL: Connection successful.
+[21:32:55]  
+[21:32:55] ===============================================
+[21:32:55]     Loading Gamemode... ( GTA FANTASYZING )   
+[21:32:55] ===============================================
+[21:32:55]  
+[21:32:55] Number of vehicle models: 0
+[21:32:55] MySQL:Players ADMIN have SQLID = 0
+[21:33:02] ADMIN has logged in.
+[21:33:02] ADMIN has logged in.
+[21:36:56] ADMIN has left the Server [Quit]
+[21:37:08] MYSQL: Connecting...
+[21:37:08] MYSQL: Connection successful.
+[21:37:08]  
+[21:37:08] ===============================================
+[21:37:08]     Loading Gamemode... ( GTA FANTASYZING )   
+[21:37:08] ===============================================
+[21:37:08]  
+[21:37:08] Number of vehicle models: 0
+[21:37:08] MySQL:Players ADMIN have SQLID = 0
+[21:37:12] ADMIN has logged in.
+[21:37:12] ADMIN has logged in.
+[21:38:41] ADMIN has left the Server [Quit]
+[21:38:53] MYSQL: Connecting...
+[21:38:53] MYSQL: Connection successful.
+[21:38:53]  
+[21:38:53] ===============================================
+[21:38:53]     Loading Gamemode... ( GTA FANTASYZING )   
+[21:38:53] ===============================================
+[21:38:53]  
+[21:38:53] Number of vehicle models: 0
+[21:38:53] MySQL:Players ADMIN have SQLID = 0
+[21:38:57] ADMIN has logged in.
+[21:38:57] ADMIN has logged in.
+[21:39:04] [chat] [ADMIN]: r
+[21:39:11] [chat] [ADMIN]: ttr
+[21:39:38] [chat] [ADMIN]: ttr
+[21:39:53] ADMIN has left the Server [Quit]
+[21:40:05] MYSQL: Connecting...
+[21:40:05] MYSQL: Connection successful.
+[21:40:05]  
+[21:40:05] ===============================================
+[21:40:05]     Loading Gamemode... ( GTA FANTASYZING )   
+[21:40:05] ===============================================
+[21:40:05]  
+[21:40:05] Number of vehicle models: 0
+[21:40:05] MySQL:Players ADMIN have SQLID = 0
+[21:40:09] ADMIN has logged in.
+[21:40:09] ADMIN has logged in.
+[21:43:15] ADMIN has left the Server [Quit]
+[21:43:27] MYSQL: Connecting...
+[21:43:27] MYSQL: Connection successful.
+[21:43:27]  
+[21:43:27] ===============================================
+[21:43:27]     Loading Gamemode... ( GTA FANTASYZING )   
+[21:43:27] ===============================================
+[21:43:27]  
+[21:43:27] Number of vehicle models: 0
+[21:43:27] MySQL:Players ADMIN have SQLID = 0
+[21:43:31] ADMIN has logged in.
+[21:43:31] ADMIN has logged in.
+[21:45:22] ADMIN has left the Server [Quit]
+[21:45:34] MYSQL: Connecting...
+[21:45:34] MYSQL: Connection successful.
+[21:45:34]  
+[21:45:34] ===============================================
+[21:45:34]     Loading Gamemode... ( GTA FANTASYZING )   
+[21:45:34] ===============================================
+[21:45:34]  
+[21:45:34] Number of vehicle models: 0
+[21:45:34] MySQL:Players ADMIN have SQLID = 0
+[21:45:38] ADMIN has logged in.
+[21:45:38] ADMIN has logged in.
+[21:47:39] [chat] [ADMIN]: fgjhgf
+[21:47:48] ADMIN has left the Server [Quit]
+[21:48:00] MYSQL: Connecting...
+[21:48:00] MYSQL: Connection successful.
+[21:48:00]  
+[21:48:00] ===============================================
+[21:48:00]     Loading Gamemode... ( GTA FANTASYZING )   
+[21:48:00] ===============================================
+[21:48:00]  
+[21:48:00] Number of vehicle models: 0
+[21:48:00] MySQL:Players ADMIN have SQLID = 0
+[21:48:04] ADMIN has logged in.
+[21:48:04] ADMIN has logged in.
+[21:50:00] [chat] [ADMIN]: fgjhgf
+[21:50:14] ADMIN has left the Server [Quit]
+[21:50:26] MYSQL: Connecting...
+[21:50:26] MYSQL: Connection successful.
+[21:50:26]  
+[21:50:26] ===============================================
+[21:50:26]     Loading Gamemode... ( GTA FANTASYZING )   
+[21:50:26] ===============================================
+[21:50:26]  
+[21:50:26] Number of vehicle models: 0
+[21:50:26] MySQL:Players ADMIN have SQLID = 0
+[21:50:34] ADMIN has logged in.
+[21:50:34] ADMIN has logged in.
+[21:50:40] [chat] [ADMIN]: t
+[21:52:10] ADMIN has left the Server [Quit]
+[21:52:22] MYSQL: Connecting...
+[21:52:22] MYSQL: Connection successful.
+[21:52:22]  
+[21:52:22] ===============================================
+[21:52:22]     Loading Gamemode... ( GTA FANTASYZING )   
+[21:52:22] ===============================================
+[21:52:22]  
+[21:52:22] Number of vehicle models: 0
+[21:52:22] MySQL:Players ADMIN have SQLID = 0
+[21:52:26] ADMIN has logged in.
+[21:52:26] ADMIN has logged in.
+[21:54:34] ADMIN has left the Server [Quit]
+[21:54:46] MYSQL: Connecting...
+[21:54:46] MYSQL: Connection successful.
+[21:54:46]  
+[21:54:46] ===============================================
+[21:54:46]     Loading Gamemode... ( GTA FANTASYZING )   
+[21:54:46] ===============================================
+[21:54:46]  
+[21:54:46] Number of vehicle models: 0
+[21:54:46] MySQL:Players ADMIN have SQLID = 0
+[21:54:50] ADMIN has logged in.
+[21:54:50] ADMIN has logged in.
+[21:57:08] ADMIN has left the Server [Quit]
+[21:57:20] MYSQL: Connecting...
+[21:57:20] MYSQL: Connection successful.
+[21:57:20]  
+[21:57:20] ===============================================
+[21:57:20]     Loading Gamemode... ( GTA FANTASYZING )   
+[21:57:20] ===============================================
+[21:57:20]  
+[21:57:20] Number of vehicle models: 0
+[21:57:20] MySQL:Players ADMIN have SQLID = 0
+[21:57:25] ADMIN has logged in.
+[21:57:25] ADMIN has logged in.
+[21:58:04] ADMIN has left the Server [Quit]
+[21:58:16] MYSQL: Connecting...
+[21:58:16] MYSQL: Connection successful.
+[21:58:16]  
+[21:58:16] ===============================================
+[21:58:16]     Loading Gamemode... ( GTA FANTASYZING )   
+[21:58:16] ===============================================
+[21:58:16]  
+[21:58:16] Number of vehicle models: 0
+[21:58:16] MySQL:Players ADMIN have SQLID = 0
+[21:58:20] ADMIN has logged in.
+[21:58:20] ADMIN has logged in.
+[22:01:26] ADMIN has left the Server [Quit]
+[22:01:38] MYSQL: Connecting...
+[22:01:38] MYSQL: Connection successful.
+[22:01:38]  
+[22:01:38] ===============================================
+[22:01:38]     Loading Gamemode... ( GTA FANTASYZING )   
+[22:01:38] ===============================================
+[22:01:38]  
+[22:01:38] Number of vehicle models: 0
+[22:01:38] MySQL:Players ADMIN have SQLID = 0
+[22:01:43] ADMIN has logged in.
+[22:01:43] ADMIN has logged in.
+[22:09:04] ADMIN has left the Server [Quit]
+[22:09:16] MYSQL: Connecting...
+[22:09:16] MYSQL: Connection successful.
+[22:09:16]  
+[22:09:16] ===============================================
+[22:09:16]     Loading Gamemode... ( GTA FANTASYZING )   
+[22:09:16] ===============================================
+[22:09:16]  
+[22:09:16] Number of vehicle models: 0
+[22:09:16] MySQL:Players ADMIN have SQLID = 0
+[22:09:20] ADMIN has logged in.
+[22:09:20] ADMIN has logged in.
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[22:03:53] filterscripts = ""  (string)
+[22:03:53] 
+[22:03:53] Server Plugins
+[22:03:53] --------------
+[22:03:53]  Loading plugin: xStreamer
+[22:03:53] xStreamer plugin loaded
+[22:03:53]   Loaded.
+[22:03:53]  Loading plugin: mysql
+[22:03:53] 
+
+  > MySQL plugin R5 successfully loaded.
+
+[22:03:53]   Loaded.
+[22:03:53]  Loaded 2 plugins.
+
+[22:03:53] 
+[22:03:53] Ban list
+[22:03:53] --------
+[22:03:53]  Loaded: samp.ban
+[22:03:53] 
+[22:03:53] 
+[22:03:53] Filterscripts
+[22:03:53] ---------------
+[22:03:53]   Loaded 0 filterscripts.
+
+[22:03:53] MYSQL: Connecting...
+[22:03:53] MYSQL: Connection successful.
+[22:03:53]  
+[22:03:53] ===============================================
+[22:03:53]     Loading Gamemode... ( GTA FANTASYZING )   
+[22:03:53] ===============================================
+[22:03:53]  
+[22:03:53] Number of vehicle models: 0
+[22:04:13] [connection] 127.0.0.1:61994 requests connection cookie.
+[22:04:14] [connection] incoming connection: 127.0.0.1:61994 id: 0
+[22:04:14] [join] ADMIN has joined the server (0:127.0.0.1)
+[22:04:14] MySQL:Players ADMIN have SQLID = 0
+[22:04:24] ADMIN has logged in.
+[22:04:24] ADMIN has logged in.
+[22:32:01] ADMIN has left the Server [Quit]
+[22:32:13] MYSQL: Connecting...
+[22:32:13] MYSQL: Connection successful.
+[22:32:13]  
+[22:32:13] ===============================================
+[22:32:13]     Loading Gamemode... ( GTA FANTASYZING )   
+[22:32:13] ===============================================
+[22:32:13]  
+[22:32:13] Number of vehicle models: 0
+[22:32:13] MySQL:Players ADMIN have SQLID = 0
+[22:32:18] ADMIN has logged in.
+[22:32:18] ADMIN has logged in.
+[22:34:05] ADMIN has left the Server [Quit]
+[22:34:05] [part] ADMIN has left the server (0:1)
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[22:39:28] filterscripts = ""  (string)
+[22:39:28] 
+[22:39:28] Server Plugins
+[22:39:28] --------------
+[22:39:28]  Loading plugin: xStreamer
+[22:39:28] xStreamer plugin loaded
+[22:39:28]   Loaded.
+[22:39:28]  Loading plugin: mysql
+[22:39:28] 
+
+  > MySQL plugin R5 successfully loaded.
+
+[22:39:28]   Loaded.
+[22:39:28]  Loaded 2 plugins.
+
+[22:39:28] 
+[22:39:28] Ban list
+[22:39:28] --------
+[22:39:28]  Loaded: samp.ban
+[22:39:28] 
+[22:39:28] 
+[22:39:28] Filterscripts
+[22:39:28] ---------------
+[22:39:28]   Loaded 0 filterscripts.
+
+[22:39:28] MYSQL: Connecting...
+[22:39:28] MYSQL: Connection successful.
+[22:39:28]  
+[22:39:28] ===============================================
+[22:39:28]     Loading Gamemode... ( GTA FANTASYZING )   
+[22:39:28] ===============================================
+[22:39:28]  
+[22:39:28] Number of vehicle models: 0
+[22:39:47] [connection] 127.0.0.1:60004 requests connection cookie.
+[22:39:48] [connection] incoming connection: 127.0.0.1:60004 id: 0
+[22:39:48] [join] ADMIN has joined the server (0:127.0.0.1)
+[22:39:48] MySQL:Players ADMIN have SQLID = 0
+[22:39:56] ADMIN has logged in.
+[22:39:56] ADMIN has logged in.
+[23:00:37] ADMIN has left the Server [Quit]
+[23:00:49] MYSQL: Connecting...
+[23:00:49] MYSQL: Connection successful.
+[23:00:49]  
+[23:00:49] ===============================================
+[23:00:49]     Loading Gamemode... ( GTA FANTASYZING )   
+[23:00:49] ===============================================
+[23:00:49]  
+[23:00:49] Number of vehicle models: 0
+[23:00:49] MySQL:Players ADMIN have SQLID = 0
+[23:00:54] ADMIN has logged in.
+[23:00:54] ADMIN has logged in.
+[23:03:26] ADMIN has left the Server [Quit]
+[23:03:38] MYSQL: Connecting...
+[23:03:38] MYSQL: Connection successful.
+[23:03:38]  
+[23:03:38] ===============================================
+[23:03:38]     Loading Gamemode... ( GTA FANTASYZING )   
+[23:03:38] ===============================================
+[23:03:38]  
+[23:03:38] Number of vehicle models: 0
+[23:03:38] MySQL:Players ADMIN have SQLID = 0
+[23:03:42] ADMIN has logged in.
+[23:03:42] ADMIN has logged in.
+[23:06:43] ADMIN has left the Server [Quit]
+[23:06:55] MYSQL: Connecting...
+[23:06:55] MYSQL: Connection successful.
+[23:06:55]  
+[23:06:55] ===============================================
+[23:06:55]     Loading Gamemode... ( GTA FANTASYZING )   
+[23:06:55] ===============================================
+[23:06:55]  
+[23:06:55] Number of vehicle models: 0
+[23:06:55] MySQL:Players ADMIN have SQLID = 0
+[23:07:00] ADMIN has logged in.
+[23:07:00] ADMIN has logged in.
+[23:11:00] ADMIN has left the Server [Quit]
+[23:11:12] MYSQL: Connecting...
+[23:11:12] MYSQL: Connection successful.
+[23:11:12]  
+[23:11:12] ===============================================
+[23:11:12]     Loading Gamemode... ( GTA FANTASYZING )   
+[23:11:12] ===============================================
+[23:11:12]  
+[23:11:12] Number of vehicle models: 0
+[23:11:12] MySQL:Players ADMIN have SQLID = 0
+[23:11:16] ADMIN has logged in.
+[23:11:16] ADMIN has logged in.
+[23:12:44] [chat] [ADMIN]: 221
+[23:12:49] ADMIN has left the Server [Quit]
+[23:13:01] MYSQL: Connecting...
+[23:13:01] MYSQL: Connection successful.
+[23:13:01]  
+[23:13:01] ===============================================
+[23:13:01]     Loading Gamemode... ( GTA FANTASYZING )   
+[23:13:01] ===============================================
+[23:13:01]  
+[23:13:01] Number of vehicle models: 0
+[23:13:01] MySQL:Players ADMIN have SQLID = 0
+[23:13:05] ADMIN has logged in.
+[23:13:05] ADMIN has logged in.
+[23:15:19] ADMIN has left the Server [Quit]
+[23:15:19] [part] ADMIN has left the server (0:1)
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[23:18:55] filterscripts = ""  (string)
+[23:18:55] 
+[23:18:55] Server Plugins
+[23:18:55] --------------
+[23:18:55]  Loading plugin: xStreamer
+[23:18:55] xStreamer plugin loaded
+[23:18:55]   Loaded.
+[23:18:55]  Loading plugin: mysql
+[23:18:55] 
+
+  > MySQL plugin R5 successfully loaded.
+
+[23:18:55]   Loaded.
+[23:18:55]  Loaded 2 plugins.
+
+[23:18:55] 
+[23:18:55] Ban list
+[23:18:55] --------
+[23:18:55]  Loaded: samp.ban
+[23:18:55] 
+[23:18:55] 
+[23:18:55] Filterscripts
+[23:18:55] ---------------
+[23:18:55]   Loaded 0 filterscripts.
+
+[23:18:55] MYSQL: Connecting...
+[23:18:55] MYSQL: Connection successful.
+[23:18:55]  
+[23:18:55] ===============================================
+[23:18:55]     Loading Gamemode... ( GTA FANTASYZING )   
+[23:18:55] ===============================================
+[23:18:55]  
+[23:18:55] Number of vehicle models: 0
+[23:19:15] [connection] 127.0.0.1:51576 requests connection cookie.
+[23:19:16] [connection] incoming connection: 127.0.0.1:51576 id: 0
+[23:19:16] [join] ADMIN has joined the server (0:127.0.0.1)
+[23:19:16] MySQL:Players ADMIN have SQLID = 0
+[23:19:24] ADMIN has logged in.
+[23:19:24] ADMIN has logged in.
+[23:22:17] [chat] [ADMIN]: ssdfgsdfg
+[23:24:49] ADMIN has left the Server [Quit]
+[23:24:49] [part] ADMIN has left the server (0:1)
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[22:25:21] filterscripts = ""  (string)
+[22:25:21] 
+[22:25:21] Server Plugins
+[22:25:21] --------------
+[22:25:21]  Loading plugin: xStreamer
+[22:25:21] xStreamer plugin loaded
+[22:25:21]   Loaded.
+[22:25:21]  Loading plugin: mysql
+[22:25:21] 
+
+  > MySQL plugin R5 successfully loaded.
+
+[22:25:21]   Loaded.
+[22:25:21]  Loaded 2 plugins.
+
+[22:25:21] 
+[22:25:21] Ban list
+[22:25:21] --------
+[22:25:21]  Loaded: samp.ban
+[22:25:21] 
+[22:25:21] 
+[22:25:21] Filterscripts
+[22:25:21] ---------------
+[22:25:21]   Loaded 0 filterscripts.
+
+[22:25:21] MYSQL: Connecting...
+[22:25:21] MYSQL: Connection successful.
+[22:25:21]  
+[22:25:21] ===============================================
+[22:25:21]     Loading Gamemode... ( GTA FANTASYZING )   
+[22:25:21] ===============================================
+[22:25:21]  
+[22:25:21] Number of vehicle models: 0
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[22:25:28] filterscripts = ""  (string)
+[22:25:28] 
+[22:25:28] Server Plugins
+[22:25:28] --------------
+[22:25:28]  Loading plugin: xStreamer
+[22:25:28] xStreamer plugin loaded
+[22:25:28]   Loaded.
+[22:25:28]  Loading plugin: mysql
+[22:25:28] 
+
+  > MySQL plugin R5 successfully loaded.
+
+[22:25:28]   Loaded.
+[22:25:28]  Loaded 2 plugins.
+
+[22:25:28] 
+[22:25:28] Ban list
+[22:25:28] --------
+[22:25:28]  Loaded: samp.ban
+[22:25:28] 
+[22:25:28] 
+[22:25:28] Filterscripts
+[22:25:28] ---------------
+[22:25:28]   Loaded 0 filterscripts.
+
+[22:25:28] MYSQL: Connecting...
+[22:25:28] MYSQL: Connection successful.
+[22:25:28]  
+[22:25:28] ===============================================
+[22:25:28]     Loading Gamemode... ( GTA FANTASYZING )   
+[22:25:28] ===============================================
+[22:25:28]  
+[22:25:28] Number of vehicle models: 0
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[22:27:12] filterscripts = ""  (string)
+[22:27:12] 
+[22:27:12] Server Plugins
+[22:27:12] --------------
+[22:27:12]  Loading plugin: xStreamer
+[22:27:12] xStreamer plugin loaded
+[22:27:12]   Loaded.
+[22:27:12]  Loading plugin: mysql
+[22:27:12] 
+
+  > MySQL plugin R5 successfully loaded.
+
+[22:27:12]   Loaded.
+[22:27:12]  Loaded 2 plugins.
+
+[22:27:12] 
+[22:27:12] Ban list
+[22:27:12] --------
+[22:27:12]  Loaded: samp.ban
+[22:27:12] 
+[22:27:12] 
+[22:27:12] Filterscripts
+[22:27:12] ---------------
+[22:27:12]   Loaded 0 filterscripts.
+
+[22:27:12] MYSQL: Connecting...
+[22:27:12] MYSQL: Connection successful.
+[22:27:12]  
+[22:27:12] ===============================================
+[22:27:12]     Loading Gamemode... ( GTA FANTASYZING )   
+[22:27:12] ===============================================
+[22:27:12]  
+[22:27:12] Number of vehicle models: 0
+[22:29:46] [connection] 127.0.0.1:57456 requests connection cookie.
+[22:29:47] [connection] incoming connection: 127.0.0.1:57456 id: 0
+[22:29:47] [join] Team_Coco has joined the server (0:127.0.0.1)
+[22:29:57] Player 0 signed up and their ID value is 0.
+[22:30:03] Team_Coco has logged in.
+[22:30:03] Team_Coco has logged in.
+[22:30:52] Team_Coco has left the Server [Quit]
+[22:30:52] [part] Team_Coco has left the server (0:1)
+[22:31:46] [connection] 127.0.0.1:60616 requests connection cookie.
+[22:31:47] [connection] incoming connection: 127.0.0.1:60616 id: 0
+[22:31:47] [join] Team_Coco has joined the server (0:127.0.0.1)
+[22:31:47] MySQL:Players Team_Coco have SQLID = 0
+[22:31:57] Team_Coco has logged in.
+[22:31:57] Team_Coco has logged in.
+[22:33:34] Team_Coco has left the Server [Quit]
+[22:33:34] [part] Team_Coco has left the server (0:1)
+[22:34:47] [connection] 127.0.0.1:55057 requests connection cookie.
+[22:34:48] [connection] incoming connection: 127.0.0.1:55057 id: 0
+[22:34:48] [join] Team_Coco has joined the server (0:127.0.0.1)
+[22:34:48] MySQL:Players Team_Coco have SQLID = 0
+[22:34:57] Team_Coco has logged in.
+[22:34:57] Team_Coco has logged in.
+[22:36:09] Team_Coco has left the Server [Quit]
+[22:36:09] [part] Team_Coco has left the server (0:1)
+[22:36:29] [connection] 127.0.0.1:50729 requests connection cookie.
+[22:36:30] [connection] incoming connection: 127.0.0.1:50729 id: 0
+[22:36:30] [join] Team_Coco has joined the server (0:127.0.0.1)
+[22:36:30] MySQL:Players Team_Coco have SQLID = 0
+[22:36:39] Team_Coco has logged in.
+[22:36:39] Team_Coco has logged in.
+[22:37:12] Team_Coco has left the Server [Quit]
+[22:37:12] [part] Team_Coco has left the server (0:1)
+[22:37:30] [connection] 127.0.0.1:63665 requests connection cookie.
+[22:37:31] [connection] incoming connection: 127.0.0.1:63665 id: 0
+[22:37:31] [join] Team_Coco has joined the server (0:127.0.0.1)
+[22:37:31] MySQL:Players Team_Coco have SQLID = 0
+[22:37:44] Team_Coco has logged in.
+[22:37:44] Team_Coco has logged in.
+[22:42:31] Team_Coco has left the Server [Quit]
+[22:42:31] [part] Team_Coco has left the server (0:1)
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[23:00:30] filterscripts = ""  (string)
+[23:00:30] 
+[23:00:30] Server Plugins
+[23:00:30] --------------
+[23:00:30]  Loading plugin: xStreamer
+[23:00:30] xStreamer plugin loaded
+[23:00:30]   Loaded.
+[23:00:30]  Loading plugin: mysql
+[23:00:30] 
+
+  > MySQL plugin R5 successfully loaded.
+
+[23:00:30]   Loaded.
+[23:00:30]  Loaded 2 plugins.
+
+[23:00:30] 
+[23:00:30] Ban list
+[23:00:30] --------
+[23:00:30]  Loaded: samp.ban
+[23:00:30] 
+[23:00:30] 
+[23:00:30] Filterscripts
+[23:00:30] ---------------
+[23:00:30]   Loaded 0 filterscripts.
+
+[23:00:30] MYSQL: Connecting...
+[23:00:30] MYSQL: Connection successful.
+[23:00:30]  
+[23:00:30] ===============================================
+[23:00:30]     Loading Gamemode... ( GTA FANTASYZING )   
+[23:00:30] ===============================================
+[23:00:30]  
+[23:00:30] Number of vehicle models: 0
+[23:01:00] [connection] 127.0.0.1:61000 requests connection cookie.
+[23:01:01] [connection] incoming connection: 127.0.0.1:61000 id: 0
+[23:01:01] [join] Team_Coco has joined the server (0:127.0.0.1)
+[23:01:01] MySQL:Players Team_Coco have SQLID = 0
+[23:01:39] Team_Coco has logged in.
+[23:01:39] Team_Coco has logged in.
+[23:08:28] Team_Coco has left the Server [Quit]
+[23:08:28] [part] Team_Coco has left the server (0:1)
